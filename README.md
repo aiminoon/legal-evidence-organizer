@@ -51,7 +51,7 @@ appendix, and the generated files.
 
 ```bash
 # 1. Clone
-git clone https://github.com/<your-username>/legal-evidence-organizer.git
+git clone https://github.com/aiminoon/legal-evidence-organizer.git
 cd legal-evidence-organizer
 
 # 2. Create a virtual environment
@@ -97,7 +97,7 @@ judgment. **Do not commit real case evidence to this repository.**
 
 Developed at FSKTM, Universiti Malaya:
 
-- Dennis
+- Dennis Aimin Oon
 - Aiman Sharuddin
 - Muhammad Imran bin Ilias
 - Fairuz Anika Mysha
